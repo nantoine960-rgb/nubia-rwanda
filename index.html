@@ -2,55 +2,102 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Nubia Rwanda</title>
-<style>
-body {
-  margin: 0;
-  font-family: Arial, sans-serif;
-  background: #101820;
-  color: white;
-  text-align: center;
-}
-header {
-  background: #e63946;
-  padding: 25px;
-}
-h1 { margin: 0; }
-main { padding: 40px 20px; }
-button {
-  background: #e63946;
-  color: white;
-  border: none;
-  padding: 14px 25px;
-  border-radius: 8px;
-  font-size: 16px;
-}
-footer {
-  padding: 20px;
-  color: #aaa;
-}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Nubia Rwanda</title>
+  <meta name="description" content="Welcome to Nubia Rwanda. Discover our digital world.">
+  <meta name="theme-color" content="#101820">
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: #101820;
+      color: #fff;
+      text-align: center;
+    }
+
+    header {
+      background: #e63946;
+      padding: 35px 15px;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(28px, 6vw, 42px);
+    }
+
+    header p {
+      margin-bottom: 0;
+    }
+
+    main {
+      max-width: 700px;
+      margin: auto;
+      padding: 65px 20px;
+    }
+
+    h2 {
+      font-size: 28px;
+    }
+
+    main p {
+      color: #d0d0d0;
+      line-height: 1.6;
+    }
+
+    button {
+      background: #e63946;
+      color: white;
+      border: 0;
+      padding: 15px 28px;
+      border-radius: 8px;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+      margin-top: 20px;
+    }
+
+    button:active {
+      opacity: 0.8;
+    }
+
+    footer {
+      padding: 22px;
+      color: #aaa;
+      border-top: 1px solid #29343d;
+    }
+  </style>
 </head>
+
 <body>
 
-<header>
-<h1>NUBIA RWANDA</h1>
-<p>Welcome to our website</p>
-</header>
+  <header>
+    <h1>NUBIA RWANDA</h1>
+    <p>Welcome to our website</p>
+  </header>
 
-<main>
-<h2>Welcome!</h2>
-<p>Discover Nubia Rwanda with us.</p>
-<button onclick="alert('Welcome to Nubia Rwanda!')">
-Get Started
-</button>
-</main>
+  <main>
+    <h2>Welcome!</h2>
 
-<footer>
-<p>© 2026 Nubia Rwanda</p>
-</footer>
+    <p>
+      Discover Nubia Rwanda with us.
+      Explore our digital world.
+    </p>
+
+    <button onclick="alert('Welcome to Nubia Rwanda!')">
+      Get Started
+    </button>
+  </main>
+
+  <footer>
+    <p>© 2026 Nubia Rwanda. All rights reserved.</p>
+  </footer>
 
 </body>
 </html>
